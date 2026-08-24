@@ -1,0 +1,10 @@
+# Local Vercel project metadata
+.vercel/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Temporary stock-photo source files.
+# Runtime markup references the optimized WebP variants only.
+assets/images/*.jpg
