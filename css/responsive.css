@@ -7,6 +7,7 @@
   .hero__content { width: min(42rem, 76%); }
   .pillar, .pillar--reverse { gap: 3rem; }
   .featured-program__media { min-height: 34rem; }
+  .learning__image { min-height: 0; }
   .why__visual { min-height: 40rem; }
   .case--compact { grid-template-columns: 1fr; }
   .case--compact .case__media { aspect-ratio: 16 / 9; }
@@ -110,7 +111,7 @@
 
   .brand__descriptor { display: none; }
   .hero { min-height: 48rem; }
-  .hero__image { object-position: 64% center; }
+  .hero__image { object-position: 61% center; transform: scale(1.03); }
   .hero__overlay { background: linear-gradient(180deg, rgba(4,21,47,.82) 0%, rgba(4,21,47,.72) 40%, rgba(4,21,47,.97) 100%); }
   .hero__inner { min-height: 48rem; padding-top: calc(var(--header-height) + 3rem); }
   .hero__content { width: 100%; margin-top: auto; padding-bottom: 2.5rem; }
@@ -129,7 +130,9 @@
   .logo-strip li:nth-child(even) { border-right: 0; }
 
   .section-heading { margin-bottom: 3.25rem; }
-  .pillar { margin-top: 5rem; gap: 2.25rem; }
+  .pillar { gap: 2.25rem; }
+  .services .section-heading { margin-bottom: 3.5rem; }
+  .services .pillar + .pillar { margin-top: 5.5rem; }
   .pillar__media, .pillar--reverse .pillar__media { aspect-ratio: 4 / 3; }
   .topic-list { grid-template-columns: 1fr; }
   .topic-list li:nth-child(odd), .topic-list li:nth-child(even) { padding-right: 0; padding-left: 0; border-left: 0; }
@@ -149,14 +152,11 @@
   .learning__image { width: 100%; min-height: 0; aspect-ratio: 4 / 3; }
 
   .why__visual { aspect-ratio: 4 / 5; }
-  .why__visual blockquote { right: 1.5rem; bottom: 1.5rem; left: 1.5rem; }
-
   .experts__header { margin-bottom: 3rem; }
   .expert-list { grid-template-columns: 1fr 1fr; gap: 2.5rem 1rem; }
   .expert h3 { font-size: 1rem; }
   .expert__portrait small { display: none; }
 
-  .case-studies { background: linear-gradient(to bottom, var(--color-white) 0 29%, var(--color-surface) 29% 100%); }
   .cases-layout { grid-template-columns: 1fr; gap: 4rem; }
   .cases-layout__supporting { gap: 3rem; }
   .case--compact { grid-template-columns: 5fr 7fr; }

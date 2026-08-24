@@ -13,6 +13,12 @@
 
 .eyebrow::before { width: 2rem; height: 2px; background: currentColor; content: ""; }
 .eyebrow--light { color: #ff8488; }
+.eyebrow--plain { gap: 0; }
+.eyebrow--plain::before { display: none; }
+
+.heading--display { font-size: clamp(2.75rem, 4.2vw, 3.75rem); }
+.heading--standard { font-size: clamp(2.4rem, 3.5vw, 3.15rem); }
+.heading--quiet { font-size: clamp(2.15rem, 3vw, 2.8rem); }
 
 .section-heading { max-width: 48rem; margin-bottom: clamp(3rem, 6vw, 5.5rem); }
 .section-heading--wide { max-width: 58rem; }
@@ -63,14 +69,29 @@
 .image-frame--portrait { aspect-ratio: 4 / 5; }
 .image-frame--panorama { aspect-ratio: 16 / 6; }
 
+.media-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  color: #7b8796;
+  background: #e8ebef;
+  box-shadow: inset 0 0 0 1px rgba(7, 30, 65, 0.06);
+}
+
+.media-placeholder--alternate { background: #e2e6ea; }
+.media-placeholder--why { background: #dde3e8; }
+.media-placeholder--editorial { background: #e6e9ec; }
+.media-placeholder__label { max-width: 15rem; font-size: 0.68rem; font-weight: 650; letter-spacing: 0.11em; line-height: 1.55; text-align: center; text-transform: uppercase; }
+
 .asset-note {
   position: absolute;
-  right: 0.65rem;
-  bottom: 0.65rem;
-  padding: 0.3rem 0.45rem;
-  color: rgba(255, 255, 255, 0.82);
-  background: rgba(4, 21, 47, 0.72);
-  font-size: 0.6rem;
+  right: 0.55rem;
+  bottom: 0.55rem;
+  padding: 0.28rem 0.4rem;
+  color: rgba(255, 255, 255, 0.76);
+  background: rgba(4, 21, 47, 0.62);
+  font-size: 0.54rem;
   font-weight: 700;
   letter-spacing: 0.08em;
   line-height: 1;

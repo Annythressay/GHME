@@ -46,6 +46,7 @@ button { border: 0; }
 .container { width: min(100% - (2 * var(--container-padding)), var(--container-max)); margin-inline: auto; }
 
 .section { padding-block: var(--section-space); }
+.section--large { padding-block: var(--section-space-large); }
 .section--compact { padding-block: var(--section-space-compact); }
 .section--surface { background: var(--color-surface); }
 .section--navy { color: var(--color-white); background: var(--color-navy); }
