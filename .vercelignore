@@ -1,3 +1,4 @@
 # Documentation and temporary source assets are not required at runtime.
 README.md
 assets/images/*.jpg
+assets/images/Image GHME/

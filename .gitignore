@@ -8,3 +8,6 @@ Thumbs.db
 # Temporary stock-photo source files.
 # Runtime markup references the optimized WebP variants only.
 assets/images/*.jpg
+
+# Client-delivered source imagery is retained locally; optimized derivatives are committed.
+assets/images/Image GHME/
